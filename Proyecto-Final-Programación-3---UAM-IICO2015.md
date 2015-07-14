@@ -1,1 +1,5 @@
-Welcome to the proyectoFinal wiki!
+Grupo de Desarrollo.
+
+- Carlos Guerrero
+- Alfredo Morales
+- Ronald Montero
